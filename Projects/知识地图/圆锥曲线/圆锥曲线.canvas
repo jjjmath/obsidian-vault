@@ -31,7 +31,7 @@
 		{"id":"b22d79920b44d622","type":"text","text":"[[1.椭圆的定义及标准方程]]","x":-1026,"y":534,"width":250,"height":60,"color":"2"},
 		{"id":"58bf36605ad777ec","type":"text","text":"[[3.椭圆的第三定义]]","x":-1001,"y":678,"width":250,"height":60,"color":"2"},
 		{"id":"4a958065476533a6","type":"text","text":"[[6.动圆圆心的轨迹]]","x":-1055,"y":827,"width":250,"height":60,"color":"2"},
-		{"id":"7e1534e30171be7c","type":"text","text":"[[5.圆内一点和圆上动点连线得中垂线（包含交轨法）]]","x":-804,"y":857,"width":250,"height":60,"color":"2"},
+		{"id":"7e1534e30171be7c","type":"text","text":"[[5.圆内一点和圆上动点连线中垂线（包含交轨法）]]","x":-804,"y":857,"width":250,"height":60,"color":"2"},
 		{"id":"bb4dfd79fcdc2d9e","type":"text","text":"[[4.椭圆的第二定义]]","x":-765,"y":738,"width":250,"height":60,"color":"2"},
 		{"id":"f31ae67e3009c503","type":"text","text":"[[47.阿基米德三角形]]","x":-563,"y":-504,"width":250,"height":60,"color":"5"},
 		{"id":"0ba4271777a57ce9","type":"text","text":"[[10.弦的中点问题---点差法]]","x":594,"y":-277,"width":250,"height":60,"color":"6"},
