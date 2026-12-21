@@ -1,0 +1,29 @@
+{
+	"version": 1,
+	"entries": [
+		{
+			"output": {
+				"location": "vault",
+				"path": "_export/Projects/自主学习课堂目标教学/数列/数列难题.docx"
+			},
+			"sources": [
+				"Projects/自主学习课堂目标教学/数列/数列难题.md"
+			],
+			"kind": "docx",
+			"contentHash": "fe6f95c3b92c64216af35fa3654fac7de9cf19d832754ffa6dc7e3301211c73a",
+			"writtenAt": "2026-12-21T08:01:13.731Z"
+		},
+		{
+			"output": {
+				"location": "vault",
+				"path": "_export/Projects/自主学习课堂目标教学/数列/数列难题.pdf"
+			},
+			"sources": [
+				"Projects/自主学习课堂目标教学/数列/数列难题.md"
+			],
+			"kind": "pdf",
+			"contentHash": "61e28338b52094ece83b43cfdc86ece2212183eb47517086d5514c47ee3af6df",
+			"writtenAt": "2026-12-21T08:19:40.686Z"
+		}
+	]
+}
